@@ -1,6 +1,6 @@
 Welcome to Focus Week!
 
-Prep-work before Monday, May 22nd
+_Prep-work before we meet in-person._
 
 We encourage you to do a small amount of prep work to get your gears turning!  
 
