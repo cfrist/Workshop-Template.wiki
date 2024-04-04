@@ -1,6 +1,4 @@
-Welcome to Focus Week!
-
-_Prep-work before we meet in-person._
+_Prep-work before we meet in-person at Focus Week!_
 
 We encourage you to do a small amount of prep work to get your gears turning!  
 
